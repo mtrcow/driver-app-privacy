@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爆單柴柴 - 隱私權政策 | Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            min-height: 100vh;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding: 32px;
+            background: linear-gradient(135deg, rgba(99,102,241,0.15), rgba(168,85,247,0.1));
+            border-radius: 24px;
+            border: 1px solid rgba(99,102,241,0.2);
+        }
+        .header h1 {
+            font-size: 28px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 4px;
+        }
+        .header .app-name {
+            font-size: 14px;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+        .header .date {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 8px;
+        }
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 32px;
+        }
+        .lang-toggle button {
+            padding: 8px 20px;
+            border-radius: 20px;
+            border: 1px solid #334155;
+            background: transparent;
+            color: #94a3b8;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .lang-toggle button.active {
+            background: #4f46e5;
+            color: white;
+            border-color: #4f46e5;
+        }
+        .section {
+            margin-bottom: 32px;
+            padding: 24px;
+            background: rgba(30, 41, 59, 0.5);
+            border-radius: 16px;
+            border: 1px solid #334155;
+        }
+        .section h2 {
+            font-size: 18px;
+            font-weight: 800;
+            color: #f8fafc;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section h2 .icon {
+            font-size: 20px;
+        }
+        .section p {
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+        .section strong {
+            color: #a5b4fc;
+        }
+        .highlight {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.2);
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin-top: 12px;
+            font-size: 13px;
+            color: #86efac;
+        }
+        .contact {
+            text-align: center;
+            padding: 24px;
+            background: rgba(99, 102, 241, 0.08);
+            border-radius: 16px;
+            border: 1px solid rgba(99, 102, 241, 0.15);
+        }
+        .contact a {
+            color: #818cf8;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .contact a:hover { text-decoration: underline; }
+        .footer {
+            text-align: center;
+            margin-top: 48px;
+            font-size: 12px;
+            color: #475569;
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>隱私權政策</h1>
+            <h1>Privacy Policy</h1>
+            <div class="app-name">爆單柴柴 Driver Dashboard</div>
+            <div class="date">Last Updated: 24 March 2026</div>
+        </div>
+
+        <div class="lang-toggle">
+            <button class="active" onclick="switchLang('zh')">繁體中文</button>
+            <button onclick="switchLang('en')">English</button>
+        </div>
+
+        <!-- 繁體中文 -->
+        <div id="zh">
+            <div class="section">
+                <h2><span class="icon">🔒</span> 1. 資料收集與使用</h2>
+                <p><strong>本應用程式「不會」在背景收集、傳輸或儲存您的任何個人資料。</strong></p>
+                <p>本應用程式為完全離線的單機工具，您在應用程式內輸入的所有資料（包含但不限於：名字、平台收入紀錄、支出紀錄、設定狀態等），<strong>僅會儲存於您目前使用的行動裝置本地端 (Local Storage) 中</strong>。</p>
+                <div class="highlight">✅ 我們沒有伺服器，也不會將您的記帳紀錄、定位資訊或任何個人隱私數據上傳至雲端或分享給任何第三方。</div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">💾</span> 2. 備份功能說明</h2>
+                <p>本應用程式提供「匯出/匯入 JSON 備份」功能，此功能完全由使用者手動觸發。匯出的備份檔案會儲存於您裝置的本地檔案系統中，或是由您自行決定透過 iOS/Android 的系統分享功能（例如：AirDrop、Google Drive、Email）傳送。</p>
+                <div class="highlight">✅ 我們無法存取您的備份檔案。</div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🛡️</span> 3. 系統權限</h2>
+                <p>本應用程式僅在需要提供特定功能時，要求基本的作業系統權限（例如：使用 Face ID/Touch ID 進行本地解鎖認證，或使用震動回饋）。這些認證完全由您的設備作業系統（iOS/Android）在本地端執行，本應用程式不會獲取您的生物辨識特徵資料。</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📋</span> 4. 重大變更</h2>
+                <p>如果我們未來增加需要連網或伺服器備份的新功能，我們將會事先更新此隱私權政策，並在應用程式內向您取得明確同意。</p>
+            </div>
+
+            <div class="contact">
+                <h2 style="justify-content:center; margin-bottom: 8px;"><span class="icon">📧</span> 5. 聯絡我們</h2>
+                <p>如果您對本隱私權政策有任何疑問，歡迎聯絡我們：</p>
+                <p style="margin-top: 8px;"><a href="mailto:tungbox@gmail.com">tungbox@gmail.com</a></p>
+            </div>
+        </div>
+
+        <!-- English -->
+        <div id="en" class="hidden">
+            <div class="section">
+                <h2><span class="icon">🔒</span> 1. Data Collection and Use</h2>
+                <p><strong>The App DOES NOT collect, transmit, or store any of your personal data on any servers.</strong></p>
+                <p>This is a purely offline local tool. All data you enter into the App (including but not limited to: name, income records, expense records, and settings) is <strong>stored locally and exclusively on your mobile device</strong>.</p>
+                <div class="highlight">✅ We do not have servers, and we do not upload your financial records, location data, or any personal information to the cloud, nor do we share it with any third parties.</div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">💾</span> 2. Backup Functionality</h2>
+                <p>The App provides a manual "Export/Import JSON backup" feature. The exported backup files are saved directly to your device's local file system or shared via your OS's native share sheet (e.g., AirDrop, Google Drive, Email) strictly based on your manual action.</p>
+                <div class="highlight">✅ We do not have access to your backup files.</div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🛡️</span> 3. System Permissions</h2>
+                <p>The App may request basic OS permissions strictly for functional purposes (e.g., using Face ID/Touch ID for local unlock authentication, or haptic feedback). This authentication is handled entirely by your device's operating system (iOS/Android) locally. The App does not collect or access your biometric data.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📋</span> 4. Changes to This Policy</h2>
+                <p>If we introduce new features in the future that require internet connectivity or cloud synchronization, we will update this Privacy Policy and obtain your explicit consent beforehand.</p>
+            </div>
+
+            <div class="contact">
+                <h2 style="justify-content:center; margin-bottom: 8px;"><span class="icon">📧</span> 5. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+                <p style="margin-top: 8px;"><a href="mailto:tungbox@gmail.com">tungbox@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 爆單柴柴 Driver Dashboard. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.getElementById('zh').classList.toggle('hidden', lang !== 'zh');
+            document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+            document.querySelectorAll('.lang-toggle button').forEach(btn => {
+                btn.classList.toggle('active', btn.textContent.includes(lang === 'zh' ? '中文' : 'English'));
+            });
+        }
+    </script>
+</body>
+</html>
